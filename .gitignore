@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 本地备份与临时文件
+*.bak-*
+*.log
+*.err
+
+# 数据与凭证（绝不入库）
+wechat-muse-data/
+data/
+session.json
+owner.json
+contacts.json
+seen_ids.json
+send_ledger.json
+unknown_senders.json
+processing.json
+wake.json
+queue/
+media/
+*.sock
+no-daemon
+daemon.json
+health.json
+token_stale.json
+token-expired-notified
+*.lock
